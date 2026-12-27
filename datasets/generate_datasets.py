@@ -1,6 +1,4 @@
 """
-SEG2102 enrolment dataset generator, version 1.1.
-
 Implements the dataset specification in the Detailed Project Brief, Sections 5-7:
   - Profiles: 10k (1,000 students, 100 courses), 100k (10,000 students, 300 courses),
     1m (100,000 students, 1,000 courses).
