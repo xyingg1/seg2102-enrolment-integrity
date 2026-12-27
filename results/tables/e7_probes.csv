@@ -1,0 +1,7 @@
+variant,invalid_status,duplicate_key,missing_student,atomicity
+A0,REJECT:validation(validator),REJECT:duplicate(index),REJECT:reference(adapter),ROLLED_BACK
+A1,ACCEPT,REJECT:duplicate(index),REJECT:reference(adapter),ROLLED_BACK
+A2,REJECT:validation(validator),ACCEPT,REJECT:reference(adapter),ROLLED_BACK
+A3,REJECT:validation(validator),REJECT:duplicate(index),ACCEPT,ROLLED_BACK
+A4,REJECT:validation(validator),REJECT:duplicate(index),REJECT:reference(adapter),"PARTIAL(enr=1,aud=0)"
+A5,ACCEPT,ACCEPT,ACCEPT,"PARTIAL(enr=1,aud=0)"

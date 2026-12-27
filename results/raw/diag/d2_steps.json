@@ -1,0 +1,83 @@
+[
+ {
+  "round": 1,
+  "variant": "A0",
+  "lookups_med_ms": 0.447958,
+  "insert_enrolment_med_ms": 0.213875,
+  "insert_audit_med_ms": 0.2033955,
+  "commit_med_ms": 0.319875,
+  "total_med_ms": 1.2035624999999999
+ },
+ {
+  "round": 1,
+  "variant": "A4",
+  "lookups_med_ms": 1.209333,
+  "insert_enrolment_med_ms": 0.813,
+  "insert_audit_med_ms": 0.7877915,
+  "commit_med_ms": 0.0,
+  "total_med_ms": 2.8198749999999997
+ },
+ {
+  "round": 1,
+  "variant": "A5",
+  "lookups_med_ms": 0.000208,
+  "insert_enrolment_med_ms": 0.7483124999999999,
+  "insert_audit_med_ms": 0.734083,
+  "commit_med_ms": 0.0,
+  "total_med_ms": 1.4996665
+ },
+ {
+  "round": 2,
+  "variant": "A4",
+  "lookups_med_ms": 0.497271,
+  "insert_enrolment_med_ms": 0.405438,
+  "insert_audit_med_ms": 0.3858955,
+  "commit_med_ms": 0.0,
+  "total_med_ms": 1.44425
+ },
+ {
+  "round": 2,
+  "variant": "A5",
+  "lookups_med_ms": 0.000208,
+  "insert_enrolment_med_ms": 0.7183545,
+  "insert_audit_med_ms": 0.6922915000000001,
+  "commit_med_ms": 0.0,
+  "total_med_ms": 1.437313
+ },
+ {
+  "round": 2,
+  "variant": "A0",
+  "lookups_med_ms": 0.453458,
+  "insert_enrolment_med_ms": 0.2156045,
+  "insert_audit_med_ms": 0.20616649999999997,
+  "commit_med_ms": 0.32366649999999997,
+  "total_med_ms": 1.2143545
+ },
+ {
+  "round": 3,
+  "variant": "A5",
+  "lookups_med_ms": 0.000209,
+  "insert_enrolment_med_ms": 0.7022085,
+  "insert_audit_med_ms": 0.6841875,
+  "commit_med_ms": 0.0,
+  "total_med_ms": 1.4085835
+ },
+ {
+  "round": 3,
+  "variant": "A0",
+  "lookups_med_ms": 0.457875,
+  "insert_enrolment_med_ms": 0.2194585,
+  "insert_audit_med_ms": 0.209791,
+  "commit_med_ms": 0.324625,
+  "total_med_ms": 1.2246665
+ },
+ {
+  "round": 3,
+  "variant": "A4",
+  "lookups_med_ms": 1.196979,
+  "insert_enrolment_med_ms": 0.7816460000000001,
+  "insert_audit_med_ms": 0.7800210000000001,
+  "commit_med_ms": 0.0,
+  "total_med_ms": 2.7775205
+ }
+]

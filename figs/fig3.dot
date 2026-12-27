@@ -1,0 +1,18 @@
+digraph G { rankdir=TB; nodesep=0.25; ranksep=0.28; bgcolor=white; compound=true;
+node [shape=box, style="rounded,filled", fillcolor="#EEF3FA", color="#2F5597", fontname="Liberation Serif", fontsize=10, margin="0.08,0.03"];
+edge [fontname="Liberation Serif", fontsize=8.5, color="#404040", arrowsize=0.6];
+caller [label="Application caller\n(no DB credentials)", fillcolor="#FFFFFF"];
+subgraph cluster_app { label="Python operation layer"; fontname="Liberation Serif"; fontsize=10; color="#7F7F7F"; style=dashed;
+  ops [label="create_enrolment · update_status\nget_* · report_enrolments"];
+  ma [label="MongoDB adapter\n(validate, ref check, txn, retry)"]; pa [label="PostgreSQL adapter\n(parameterised SQL, txn)"]; }
+subgraph cluster_mdb { label="MongoDB replica set (M0/M1/M2)"; fontname="Liberation Serif"; fontsize=10; color="#2F5597";
+  reg [label="registrar role", fillcolor="#FFF4DE", color="#B7791F"]; rep [label="reporter role", fillcolor="#FFF4DE", color="#B7791F"];
+  src [label="students · courses\nenrolments · audit_events\n($jsonSchema, unique indexes)", shape=cylinder, fillcolor="#F2F2F2"];
+  view [label="enrolment_report view\n(5 approved fields)", shape=cylinder, fillcolor="#E8F5E9", color="#2E7D32"]; }
+pg [label="PostgreSQL P1\nPK/FK/CHECK, owner-rights view,\nSELECT on view only", shape=cylinder, fillcolor="#F2F2F2"];
+caller -> ops; ops -> ma; ops -> pa; ma -> reg; ma -> rep; pa -> pg;
+reg -> src [label=" find/insert/update"]; rep -> view [label=" find"]; view -> src [style=dotted, label=" pipeline"];
+rep -> src [label=" denied (M2)", color="#C00000", fontcolor="#C00000", style=dashed];
+bypass [label="Direct registrar write\n(bypass path, test F03)", shape=box, style="filled", fillcolor="#FDECEA", color="#C00000"];
+bypass -> reg [color="#C00000", style=dashed];
+}

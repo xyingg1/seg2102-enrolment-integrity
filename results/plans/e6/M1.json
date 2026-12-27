@@ -1,0 +1,724 @@
+{
+ "W2": {
+  "explainVersion": "1",
+  "queryPlanner": {
+   "namespace": "uni_m1.enrolments",
+   "parsedQuery": {
+    "student_id": {
+     "$eq": "S0009093"
+    }
+   },
+   "indexFilterSet": false,
+   "queryHash": "54443EF4",
+   "planCacheShapeHash": "54443EF4",
+   "planCacheKey": "886245C7",
+   "optimizationTimeMillis": 0,
+   "maxIndexedOrSolutionsReached": false,
+   "maxIndexedAndSolutionsReached": false,
+   "maxScansToExplodeReached": false,
+   "prunedSimilarIndexes": false,
+   "winningPlan": {
+    "isCached": false,
+    "stage": "FETCH",
+    "inputStage": {
+     "stage": "IXSCAN",
+     "keyPattern": {
+      "student_id": 1,
+      "enrolment_id": 1
+     },
+     "indexName": "w2_student",
+     "isMultiKey": false,
+     "multiKeyPaths": {
+      "student_id": [],
+      "enrolment_id": []
+     },
+     "isUnique": false,
+     "isSparse": false,
+     "isPartial": false,
+     "indexVersion": 2,
+     "direction": "forward",
+     "indexBounds": {
+      "student_id": [
+       "[\"S0009093\", \"S0009093\"]"
+      ],
+      "enrolment_id": [
+       "[MinKey, MaxKey]"
+      ]
+     }
+    }
+   },
+   "rejectedPlans": [
+    {
+     "isCached": false,
+     "stage": "SORT",
+     "sortPattern": {
+      "enrolment_id": 1
+     },
+     "memLimit": 104857600,
+     "type": "simple",
+     "inputStage": {
+      "stage": "FETCH",
+      "inputStage": {
+       "stage": "IXSCAN",
+       "keyPattern": {
+        "student_id": 1,
+        "course_id": 1,
+        "semester": 1
+       },
+       "indexName": "uniq_student_course_sem",
+       "isMultiKey": false,
+       "multiKeyPaths": {
+        "student_id": [],
+        "course_id": [],
+        "semester": []
+       },
+       "isUnique": true,
+       "isSparse": false,
+       "isPartial": false,
+       "indexVersion": 2,
+       "direction": "forward",
+       "indexBounds": {
+        "student_id": [
+         "[\"S0009093\", \"S0009093\"]"
+        ],
+        "course_id": [
+         "[MinKey, MaxKey]"
+        ],
+        "semester": [
+         "[MinKey, MaxKey]"
+        ]
+       }
+      }
+     }
+    }
+   ]
+  },
+  "executionStats": {
+   "executionSuccess": true,
+   "nReturned": 7,
+   "executionTimeMillis": 0,
+   "totalKeysExamined": 7,
+   "totalDocsExamined": 7,
+   "executionStages": {
+    "isCached": false,
+    "stage": "FETCH",
+    "nReturned": 7,
+    "executionTimeMillisEstimate": 0,
+    "works": 9,
+    "advanced": 7,
+    "needTime": 0,
+    "needYield": 0,
+    "saveState": 0,
+    "restoreState": 0,
+    "isEOF": 1,
+    "docsExamined": 7,
+    "alreadyHasObj": 0,
+    "inputStage": {
+     "stage": "IXSCAN",
+     "nReturned": 7,
+     "executionTimeMillisEstimate": 0,
+     "works": 8,
+     "advanced": 7,
+     "needTime": 0,
+     "needYield": 0,
+     "saveState": 0,
+     "restoreState": 0,
+     "isEOF": 1,
+     "keyPattern": {
+      "student_id": 1,
+      "enrolment_id": 1
+     },
+     "indexName": "w2_student",
+     "isMultiKey": false,
+     "multiKeyPaths": {
+      "student_id": [],
+      "enrolment_id": []
+     },
+     "isUnique": false,
+     "isSparse": false,
+     "isPartial": false,
+     "indexVersion": 2,
+     "direction": "forward",
+     "indexBounds": {
+      "student_id": [
+       "[\"S0009093\", \"S0009093\"]"
+      ],
+      "enrolment_id": [
+       "[MinKey, MaxKey]"
+      ]
+     },
+     "keysExamined": 7,
+     "seeks": 1,
+     "dupsTested": 0,
+     "dupsDropped": 0
+    }
+   },
+   "allPlansExecution": [
+    {
+     "nReturned": 7,
+     "executionTimeMillisEstimate": 0,
+     "totalKeysExamined": 7,
+     "totalDocsExamined": 7,
+     "score": 2.8752,
+     "executionStages": {
+      "isCached": false,
+      "stage": "FETCH",
+      "nReturned": 7,
+      "executionTimeMillisEstimate": 0,
+      "works": 8,
+      "advanced": 7,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "docsExamined": 7,
+      "alreadyHasObj": 0,
+      "inputStage": {
+       "stage": "IXSCAN",
+       "nReturned": 7,
+       "executionTimeMillisEstimate": 0,
+       "works": 8,
+       "advanced": 7,
+       "needTime": 0,
+       "needYield": 0,
+       "saveState": 0,
+       "restoreState": 0,
+       "isEOF": 1,
+       "keyPattern": {
+        "student_id": 1,
+        "enrolment_id": 1
+       },
+       "indexName": "w2_student",
+       "isMultiKey": false,
+       "multiKeyPaths": {
+        "student_id": [],
+        "enrolment_id": []
+       },
+       "isUnique": false,
+       "isSparse": false,
+       "isPartial": false,
+       "indexVersion": 2,
+       "direction": "forward",
+       "indexBounds": {
+        "student_id": [
+         "[\"S0009093\", \"S0009093\"]"
+        ],
+        "enrolment_id": [
+         "[MinKey, MaxKey]"
+        ]
+       },
+       "keysExamined": 7,
+       "seeks": 1,
+       "dupsTested": 0,
+       "dupsDropped": 0
+      }
+     }
+    },
+    {
+     "nReturned": 0,
+     "executionTimeMillisEstimate": 0,
+     "totalKeysExamined": 7,
+     "totalDocsExamined": 7,
+     "score": 1.0001,
+     "executionStages": {
+      "isCached": false,
+      "stage": "SORT",
+      "nReturned": 0,
+      "executionTimeMillisEstimate": 0,
+      "works": 8,
+      "advanced": 0,
+      "needTime": 8,
+      "needYield": 0,
+      "saveState": 1,
+      "restoreState": 0,
+      "isEOF": 0,
+      "sortPattern": {
+       "enrolment_id": 1
+      },
+      "memLimit": 104857600,
+      "type": "simple",
+      "totalDataSizeSorted": 1376,
+      "usedDisk": false,
+      "spills": 0,
+      "spilledDataStorageSize": 0,
+      "inputStage": {
+       "stage": "FETCH",
+       "nReturned": 7,
+       "executionTimeMillisEstimate": 0,
+       "works": 8,
+       "advanced": 7,
+       "needTime": 0,
+       "needYield": 0,
+       "saveState": 1,
+       "restoreState": 0,
+       "isEOF": 1,
+       "docsExamined": 7,
+       "alreadyHasObj": 0,
+       "inputStage": {
+        "stage": "IXSCAN",
+        "nReturned": 7,
+        "executionTimeMillisEstimate": 0,
+        "works": 8,
+        "advanced": 7,
+        "needTime": 0,
+        "needYield": 0,
+        "saveState": 1,
+        "restoreState": 0,
+        "isEOF": 1,
+        "keyPattern": {
+         "student_id": 1,
+         "course_id": 1,
+         "semester": 1
+        },
+        "indexName": "uniq_student_course_sem",
+        "isMultiKey": false,
+        "multiKeyPaths": {
+         "student_id": [],
+         "course_id": [],
+         "semester": []
+        },
+        "isUnique": true,
+        "isSparse": false,
+        "isPartial": false,
+        "indexVersion": 2,
+        "direction": "forward",
+        "indexBounds": {
+         "student_id": [
+          "[\"S0009093\", \"S0009093\"]"
+         ],
+         "course_id": [
+          "[MinKey, MaxKey]"
+         ],
+         "semester": [
+          "[MinKey, MaxKey]"
+         ]
+        },
+        "keysExamined": 7,
+        "seeks": 1,
+        "dupsTested": 0,
+        "dupsDropped": 0
+       }
+      }
+     }
+    }
+   ]
+  },
+  "queryShapeHash": "0D17372802A6ECF6591F88954878E039214C485A67EE7D98F624B04AB411AB09",
+  "command": {
+   "find": "enrolments",
+   "filter": {
+    "student_id": "S0009093"
+   },
+   "sort": {
+    "enrolment_id": 1
+   },
+   "$db": "uni_m1"
+  },
+  "serverInfo": {
+   "host": "245f78fee0f6",
+   "port": 27017,
+   "version": "8.0.38",
+   "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+  },
+  "serverParameters": {
+   "internalQueryFacetBufferSizeBytes": 104857600,
+   "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+   "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+   "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+   "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+   "internalQueryProhibitBlockingMergeOnMongoS": 0,
+   "internalQueryMaxAddToSetBytes": 104857600,
+   "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+   "internalQueryFrameworkControl": "trySbeRestricted",
+   "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0,
+  "$clusterTime": {
+   "clusterTime": "Timestamp(1795704376, 38)",
+   "signature": {
+    "hash": "b'\\xc5\\xfb\\xf1`\\\\5\\xf1\\xe2\\xbc\\x07\\xb3\\xa1\\x94\\xa9\\xb1\\x93\\x00\\x1c\\xd0\\x18'",
+    "keyId": 7712064060044345350
+   }
+  },
+  "operationTime": "Timestamp(1795704376, 38)"
+ },
+ "W3": {
+  "explainVersion": "1",
+  "queryPlanner": {
+   "namespace": "uni_m1.enrolments",
+   "parsedQuery": {
+    "$and": [
+     {
+      "course_id": {
+       "$eq": "C00178"
+      }
+     },
+     {
+      "semester": {
+       "$eq": "2026S1"
+      }
+     }
+    ]
+   },
+   "indexFilterSet": false,
+   "queryHash": "2557A20C",
+   "planCacheShapeHash": "2557A20C",
+   "planCacheKey": "1C51AD94",
+   "optimizationTimeMillis": 0,
+   "maxIndexedOrSolutionsReached": false,
+   "maxIndexedAndSolutionsReached": false,
+   "maxScansToExplodeReached": false,
+   "prunedSimilarIndexes": false,
+   "winningPlan": {
+    "isCached": false,
+    "stage": "LIMIT",
+    "limitAmount": 100,
+    "inputStage": {
+     "stage": "FETCH",
+     "inputStage": {
+      "stage": "IXSCAN",
+      "keyPattern": {
+       "course_id": 1,
+       "semester": 1,
+       "enrolment_id": 1
+      },
+      "indexName": "w3_course_sem",
+      "isMultiKey": false,
+      "multiKeyPaths": {
+       "course_id": [],
+       "semester": [],
+       "enrolment_id": []
+      },
+      "isUnique": false,
+      "isSparse": false,
+      "isPartial": false,
+      "indexVersion": 2,
+      "direction": "forward",
+      "indexBounds": {
+       "course_id": [
+        "[\"C00178\", \"C00178\"]"
+       ],
+       "semester": [
+        "[\"2026S1\", \"2026S1\"]"
+       ],
+       "enrolment_id": [
+        "[MinKey, MaxKey]"
+       ]
+      }
+     }
+    }
+   },
+   "rejectedPlans": []
+  },
+  "executionStats": {
+   "executionSuccess": true,
+   "nReturned": 39,
+   "executionTimeMillis": 0,
+   "totalKeysExamined": 39,
+   "totalDocsExamined": 39,
+   "executionStages": {
+    "isCached": false,
+    "stage": "LIMIT",
+    "nReturned": 39,
+    "executionTimeMillisEstimate": 0,
+    "works": 40,
+    "advanced": 39,
+    "needTime": 0,
+    "needYield": 0,
+    "saveState": 0,
+    "restoreState": 0,
+    "isEOF": 1,
+    "limitAmount": 100,
+    "inputStage": {
+     "stage": "FETCH",
+     "nReturned": 39,
+     "executionTimeMillisEstimate": 0,
+     "works": 40,
+     "advanced": 39,
+     "needTime": 0,
+     "needYield": 0,
+     "saveState": 0,
+     "restoreState": 0,
+     "isEOF": 1,
+     "docsExamined": 39,
+     "alreadyHasObj": 0,
+     "inputStage": {
+      "stage": "IXSCAN",
+      "nReturned": 39,
+      "executionTimeMillisEstimate": 0,
+      "works": 40,
+      "advanced": 39,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "keyPattern": {
+       "course_id": 1,
+       "semester": 1,
+       "enrolment_id": 1
+      },
+      "indexName": "w3_course_sem",
+      "isMultiKey": false,
+      "multiKeyPaths": {
+       "course_id": [],
+       "semester": [],
+       "enrolment_id": []
+      },
+      "isUnique": false,
+      "isSparse": false,
+      "isPartial": false,
+      "indexVersion": 2,
+      "direction": "forward",
+      "indexBounds": {
+       "course_id": [
+        "[\"C00178\", \"C00178\"]"
+       ],
+       "semester": [
+        "[\"2026S1\", \"2026S1\"]"
+       ],
+       "enrolment_id": [
+        "[MinKey, MaxKey]"
+       ]
+      },
+      "keysExamined": 39,
+      "seeks": 1,
+      "dupsTested": 0,
+      "dupsDropped": 0
+     }
+    }
+   },
+   "allPlansExecution": []
+  },
+  "queryShapeHash": "DF1716955204BEDF7D40FC762C3D5A6979E053A8545659021251C6F9D647AAA8",
+  "command": {
+   "find": "enrolments",
+   "filter": {
+    "course_id": "C00178",
+    "semester": "2026S1"
+   },
+   "sort": {
+    "enrolment_id": 1
+   },
+   "limit": 100,
+   "singleBatch": true,
+   "$db": "uni_m1"
+  },
+  "serverInfo": {
+   "host": "245f78fee0f6",
+   "port": 27017,
+   "version": "8.0.38",
+   "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+  },
+  "serverParameters": {
+   "internalQueryFacetBufferSizeBytes": 104857600,
+   "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+   "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+   "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+   "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+   "internalQueryProhibitBlockingMergeOnMongoS": 0,
+   "internalQueryMaxAddToSetBytes": 104857600,
+   "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+   "internalQueryFrameworkControl": "trySbeRestricted",
+   "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0,
+  "$clusterTime": {
+   "clusterTime": "Timestamp(1795704376, 38)",
+   "signature": {
+    "hash": "b'\\xc5\\xfb\\xf1`\\\\5\\xf1\\xe2\\xbc\\x07\\xb3\\xa1\\x94\\xa9\\xb1\\x93\\x00\\x1c\\xd0\\x18'",
+    "keyId": 7712064060044345350
+   }
+  },
+  "operationTime": "Timestamp(1795704376, 38)"
+ },
+ "W5": {
+  "explainVersion": "1",
+  "queryPlanner": {
+   "namespace": "uni_m1.enrolments",
+   "parsedQuery": {
+    "$and": [
+     {
+      "course_id": {
+       "$eq": "C00178"
+      }
+     },
+     {
+      "semester": {
+       "$eq": "2026S1"
+      }
+     }
+    ]
+   },
+   "indexFilterSet": false,
+   "queryHash": "2557A20C",
+   "planCacheShapeHash": "2557A20C",
+   "planCacheKey": "1C51AD94",
+   "optimizationTimeMillis": 0,
+   "maxIndexedOrSolutionsReached": false,
+   "maxIndexedAndSolutionsReached": false,
+   "maxScansToExplodeReached": false,
+   "prunedSimilarIndexes": false,
+   "winningPlan": {
+    "isCached": false,
+    "stage": "LIMIT",
+    "limitAmount": 100,
+    "inputStage": {
+     "stage": "FETCH",
+     "inputStage": {
+      "stage": "IXSCAN",
+      "keyPattern": {
+       "course_id": 1,
+       "semester": 1,
+       "enrolment_id": 1
+      },
+      "indexName": "w3_course_sem",
+      "isMultiKey": false,
+      "multiKeyPaths": {
+       "course_id": [],
+       "semester": [],
+       "enrolment_id": []
+      },
+      "isUnique": false,
+      "isSparse": false,
+      "isPartial": false,
+      "indexVersion": 2,
+      "direction": "forward",
+      "indexBounds": {
+       "course_id": [
+        "[\"C00178\", \"C00178\"]"
+       ],
+       "semester": [
+        "[\"2026S1\", \"2026S1\"]"
+       ],
+       "enrolment_id": [
+        "[MinKey, MaxKey]"
+       ]
+      }
+     }
+    }
+   },
+   "rejectedPlans": []
+  },
+  "executionStats": {
+   "executionSuccess": true,
+   "nReturned": 39,
+   "executionTimeMillis": 0,
+   "totalKeysExamined": 39,
+   "totalDocsExamined": 39,
+   "executionStages": {
+    "isCached": false,
+    "stage": "LIMIT",
+    "nReturned": 39,
+    "executionTimeMillisEstimate": 0,
+    "works": 40,
+    "advanced": 39,
+    "needTime": 0,
+    "needYield": 0,
+    "saveState": 0,
+    "restoreState": 0,
+    "isEOF": 1,
+    "limitAmount": 100,
+    "inputStage": {
+     "stage": "FETCH",
+     "nReturned": 39,
+     "executionTimeMillisEstimate": 0,
+     "works": 40,
+     "advanced": 39,
+     "needTime": 0,
+     "needYield": 0,
+     "saveState": 0,
+     "restoreState": 0,
+     "isEOF": 1,
+     "docsExamined": 39,
+     "alreadyHasObj": 0,
+     "inputStage": {
+      "stage": "IXSCAN",
+      "nReturned": 39,
+      "executionTimeMillisEstimate": 0,
+      "works": 40,
+      "advanced": 39,
+      "needTime": 0,
+      "needYield": 0,
+      "saveState": 0,
+      "restoreState": 0,
+      "isEOF": 1,
+      "keyPattern": {
+       "course_id": 1,
+       "semester": 1,
+       "enrolment_id": 1
+      },
+      "indexName": "w3_course_sem",
+      "isMultiKey": false,
+      "multiKeyPaths": {
+       "course_id": [],
+       "semester": [],
+       "enrolment_id": []
+      },
+      "isUnique": false,
+      "isSparse": false,
+      "isPartial": false,
+      "indexVersion": 2,
+      "direction": "forward",
+      "indexBounds": {
+       "course_id": [
+        "[\"C00178\", \"C00178\"]"
+       ],
+       "semester": [
+        "[\"2026S1\", \"2026S1\"]"
+       ],
+       "enrolment_id": [
+        "[MinKey, MaxKey]"
+       ]
+      },
+      "keysExamined": 39,
+      "seeks": 1,
+      "dupsTested": 0,
+      "dupsDropped": 0
+     }
+    }
+   }
+  },
+  "queryShapeHash": "285F17CEAB28F5D60848E2F7AE440D42E18A350247DAC28FAA2DAF1B854FEDE2",
+  "command": {
+   "find": "enrolments",
+   "filter": {
+    "course_id": "C00178",
+    "semester": "2026S1"
+   },
+   "sort": {
+    "enrolment_id": 1
+   },
+   "limit": 100,
+   "$db": "uni_m1"
+  },
+  "serverInfo": {
+   "host": "245f78fee0f6",
+   "port": 27017,
+   "version": "8.0.38",
+   "gitVersion": "b2f7afe3a6838999fd375c7a7ea678189f795568"
+  },
+  "serverParameters": {
+   "internalQueryFacetBufferSizeBytes": 104857600,
+   "internalQueryFacetMaxOutputDocSizeBytes": 104857600,
+   "internalLookupStageIntermediateDocumentMaxSizeBytes": 104857600,
+   "internalDocumentSourceGroupMaxMemoryBytes": 104857600,
+   "internalQueryMaxBlockingSortMemoryUsageBytes": 104857600,
+   "internalQueryProhibitBlockingMergeOnMongoS": 0,
+   "internalQueryMaxAddToSetBytes": 104857600,
+   "internalDocumentSourceSetWindowFieldsMaxMemoryBytes": 104857600,
+   "internalQueryFrameworkControl": "trySbeRestricted",
+   "internalQueryPlannerIgnoreIndexWithCollationForRegex": 1
+  },
+  "ok": 1.0,
+  "$clusterTime": {
+   "clusterTime": "Timestamp(1795704376, 38)",
+   "signature": {
+    "hash": "b'\\xc5\\xfb\\xf1`\\\\5\\xf1\\xe2\\xbc\\x07\\xb3\\xa1\\x94\\xa9\\xb1\\x93\\x00\\x1c\\xd0\\x18'",
+    "keyId": 7712064060044345350
+   }
+  },
+  "operationTime": "Timestamp(1795704376, 38)"
+ }
+}

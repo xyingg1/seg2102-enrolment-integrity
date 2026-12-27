@@ -1,0 +1,89 @@
+{
+  "generator_version": "1.1",
+  "seed": 2102,
+  "profile": "10k",
+  "design": "controlled",
+  "counts": {
+    "students": 1000,
+    "courses": 100,
+    "enrolments": 10000,
+    "audit_events": 0,
+    "w1_trace": 10000
+  },
+  "seed_semesters": [
+    "2026S1"
+  ],
+  "trace_semester": "2026S2",
+  "realized_status_percent": {
+    "ACTIVE": 70.43,
+    "COMPLETED": 19.74,
+    "DROPPED": 9.83
+  },
+  "programme_counts": {
+    "BIS": 250,
+    "BCS": 250,
+    "BIT": 250,
+    "BSE": 250
+  },
+  "credit_counts": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 25
+  },
+  "enrolments_per_student": {
+    "min": 10,
+    "max": 10,
+    "mean": 10.0
+  },
+  "enrolments_per_course": {
+    "min": 79,
+    "median": 100,
+    "max": 131
+  },
+  "semester_counts": {
+    "2026S1": 10000
+  },
+  "files": {
+    "courses.csv": {
+      "bytes": 2224,
+      "sha256": "4018c1be927966e80a214c00b67e02d663fc4d3b705285dccd8a01f54be61c80"
+    },
+    "courses.jsonl": {
+      "bytes": 5800,
+      "sha256": "6aaa1a6d68784d81ec1e1ff530eeeabb8779ebafae9db7a0576d9886b7feeabf"
+    },
+    "enrolments.csv": {
+      "bytes": 626970,
+      "sha256": "dafab40d8ec02d66bb49bd29ca71fd854cc41671158531fb318121684ef18675"
+    },
+    "enrolments.jsonl": {
+      "bytes": 1536905,
+      "sha256": "3f492dc86ad6b0073cfd03db2d433c6f38083b4304e0e1a8c7800dfad4aff869"
+    },
+    "students.csv": {
+      "bytes": 60032,
+      "sha256": "87ec874336fe5d3ed45da9056092a744c5aa92bd18d7e4bb6fc986905b1957a3"
+    },
+    "students.jsonl": {
+      "bytes": 110000,
+      "sha256": "d3626253e3dc340b63db47db7c5c94b49b7ee1b923605d2b6183a7bce176bf12"
+    },
+    "test_cases.csv": {
+      "bytes": 10721,
+      "sha256": "db15064c5823fda3ebc432270a164ea3f5183256e0d8b491f1ddce862dc21c06"
+    },
+    "w1_trace.csv": {
+      "bytes": 778982,
+      "sha256": "824db55e93a0a8119ecb6ce1e0e8a522e427839a8dec28923a65816511fe2f5d"
+    },
+    "w1_trace.jsonl": {
+      "bytes": 1978894,
+      "sha256": "a17b010350eb490b605008899e9f6fa005b5c6a792cdd643749eda1a085694e5"
+    },
+    "workload_keys.json": {
+      "bytes": 126479,
+      "sha256": "73c9adf2e169be457857e7190a4578953eef3c77482951dd33187c5d32c8634f"
+    }
+  }
+}

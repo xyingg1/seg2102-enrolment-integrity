@@ -1,0 +1,17 @@
+digraph G { rankdir=TB; nodesep=0.15; ranksep=0.14; bgcolor=white;
+node [shape=box, style="rounded,filled", fillcolor="#EEF3FA", color="#2F5597", fontname="Liberation Serif", fontsize=11, width=2.9, height=0.32, margin="0.08,0.03"];
+edge [color="#404040", arrowsize=0.6];
+a [label="1. Literature review (20 papers, 5 themes) and gap"];
+b [label="2. Define data model, rules I1–I8, access policies"];
+c [label="3. Generate and validate datasets (10k, 100k, r100k)"];
+d [label="4. Implement M0, M1, M2 (MongoDB) and P1 (PostgreSQL)"];
+e [label="5. Pilot run, save query plans", fillcolor="#FFF4DE", color="#B7791F"];
+f [label="6. E4: 36 correctness and access tests"];
+g [label="7. E1 overhead, E2 growth, E6 skew (5 reps each)"];
+h [label="8. E5: three-member replica set"];
+i [label="9. Analysis script and validation checks"];
+j [label="10. Comparison with solutions from the literature"];
+k [label="11. Conclusions per research question", fillcolor="#E8F5E9", color="#2E7D32"];
+a->b->c->d->e->f->g->h->i->j->k;
+e->d [label=" fix", fontsize=9, fontname="Liberation Serif", style=dashed, constraint=false];
+}

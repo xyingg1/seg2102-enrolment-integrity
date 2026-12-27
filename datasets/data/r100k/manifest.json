@@ -1,0 +1,93 @@
+{
+  "generator_version": "1.1",
+  "seed": 2102,
+  "profile": "r100k",
+  "design": "realistic",
+  "counts": {
+    "students": 10000,
+    "courses": 300,
+    "enrolments": 100165,
+    "audit_events": 0,
+    "w1_trace": 100000
+  },
+  "seed_semesters": [
+    "2025S1",
+    "2025S2",
+    "2026S1"
+  ],
+  "trace_semester": "2026S2",
+  "realized_status_percent": {
+    "ACTIVE": 23.29,
+    "COMPLETED": 63.41,
+    "DROPPED": 13.3
+  },
+  "programme_counts": {
+    "BIS": 3506,
+    "BCS": 3054,
+    "BSE": 1481,
+    "BIT": 1959
+  },
+  "credit_counts": {
+    "1": 30,
+    "2": 57,
+    "3": 105,
+    "4": 108
+  },
+  "enrolments_per_student": {
+    "min": 6,
+    "max": 14,
+    "mean": 10.02
+  },
+  "enrolments_per_course": {
+    "min": 43,
+    "median": 126,
+    "max": 8342
+  },
+  "semester_counts": {
+    "2025S1": 33289,
+    "2025S2": 33559,
+    "2026S1": 33317
+  },
+  "files": {
+    "courses.csv": {
+      "bytes": 6624,
+      "sha256": "ee0e333faff71370d02ee31dccb1b79e5e5d7cace9b23cd1674788bbc5ce4fd2"
+    },
+    "courses.jsonl": {
+      "bytes": 17400,
+      "sha256": "03a056a8b7796657bfbbb7a4ebb3ef790b334d53bc847f33d8bebfba284b5df8"
+    },
+    "enrolments.csv": {
+      "bytes": 6414157,
+      "sha256": "260042a802eb0ce35214990a3a18c2cd1754c22f083745b4524f729ff4503fe9"
+    },
+    "enrolments.jsonl": {
+      "bytes": 15529107,
+      "sha256": "55c89159e26f340a0301029cec02af952e1fc5ac222610d7119d5079ff0f5ad8"
+    },
+    "students.csv": {
+      "bytes": 600032,
+      "sha256": "0e07219221a38d3a58b0ab17721f83f7b9673e21b1d7f1ffa7c22e3f7595d256"
+    },
+    "students.jsonl": {
+      "bytes": 1100000,
+      "sha256": "09b40a314bd215ff0e1d2f0131b1b33ebb97af003ebd79ef4a8e1ab68e9e9728"
+    },
+    "test_cases.csv": {
+      "bytes": 10721,
+      "sha256": "4123a091026c73c81b3d7c338175387378ed1e9bd184fe86859fdf131d711e5e"
+    },
+    "w1_trace.csv": {
+      "bytes": 7888983,
+      "sha256": "12898b802c9d30c441b618be91331755a382ee96353d114355ff1a64b5d9dcf3"
+    },
+    "w1_trace.jsonl": {
+      "bytes": 19888895,
+      "sha256": "586a0919ded5c60b500384d5bc2359995d84dee7e473175551183ca77625666c"
+    },
+    "workload_keys.json": {
+      "bytes": 126447,
+      "sha256": "11cce2d4bb2c660a5b9e4d548af96b46cd66ecc9803aae92ea1fc548d04db17f"
+    }
+  }
+}

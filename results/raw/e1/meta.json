@@ -1,0 +1,458 @@
+{
+ "profile": "100k",
+ "ops": 5000,
+ "warmup": 1000,
+ "reps": 5,
+ "configs": [
+  "M0",
+  "M1",
+  "M2",
+  "P1"
+ ],
+ "started": "2026-11-26T22:21:56",
+ "schedule": [
+  {
+   "workload": "W1",
+   "rep": 1,
+   "order": [
+    "M0",
+    "M1",
+    "M2",
+    "P1"
+   ]
+  },
+  {
+   "workload": "W1",
+   "rep": 2,
+   "order": [
+    "M1",
+    "M2",
+    "P1",
+    "M0"
+   ]
+  },
+  {
+   "workload": "W1",
+   "rep": 3,
+   "order": [
+    "M2",
+    "P1",
+    "M0",
+    "M1"
+   ]
+  },
+  {
+   "workload": "W1",
+   "rep": 4,
+   "order": [
+    "P1",
+    "M0",
+    "M1",
+    "M2"
+   ]
+  },
+  {
+   "workload": "W1",
+   "rep": 5,
+   "order": [
+    "M0",
+    "M1",
+    "M2",
+    "P1"
+   ]
+  },
+  {
+   "workload": "W2",
+   "rep": 1,
+   "order": [
+    "M0",
+    "M1",
+    "M2",
+    "P1"
+   ]
+  },
+  {
+   "workload": "W2",
+   "rep": 2,
+   "order": [
+    "M1",
+    "M2",
+    "P1",
+    "M0"
+   ]
+  },
+  {
+   "workload": "W2",
+   "rep": 3,
+   "order": [
+    "M2",
+    "P1",
+    "M0",
+    "M1"
+   ]
+  },
+  {
+   "workload": "W2",
+   "rep": 4,
+   "order": [
+    "P1",
+    "M0",
+    "M1",
+    "M2"
+   ]
+  },
+  {
+   "workload": "W2",
+   "rep": 5,
+   "order": [
+    "M0",
+    "M1",
+    "M2",
+    "P1"
+   ]
+  },
+  {
+   "workload": "W3",
+   "rep": 1,
+   "order": [
+    "M0",
+    "M1",
+    "M2",
+    "P1"
+   ]
+  },
+  {
+   "workload": "W3",
+   "rep": 2,
+   "order": [
+    "M1",
+    "M2",
+    "P1",
+    "M0"
+   ]
+  },
+  {
+   "workload": "W3",
+   "rep": 3,
+   "order": [
+    "M2",
+    "P1",
+    "M0",
+    "M1"
+   ]
+  },
+  {
+   "workload": "W3",
+   "rep": 4,
+   "order": [
+    "P1",
+    "M0",
+    "M1",
+    "M2"
+   ]
+  },
+  {
+   "workload": "W3",
+   "rep": 5,
+   "order": [
+    "M0",
+    "M1",
+    "M2",
+    "P1"
+   ]
+  },
+  {
+   "workload": "W4",
+   "rep": 1,
+   "order": [
+    "M0",
+    "M1",
+    "M2",
+    "P1"
+   ]
+  },
+  {
+   "workload": "W4",
+   "rep": 2,
+   "order": [
+    "M1",
+    "M2",
+    "P1",
+    "M0"
+   ]
+  },
+  {
+   "workload": "W4",
+   "rep": 3,
+   "order": [
+    "M2",
+    "P1",
+    "M0",
+    "M1"
+   ]
+  },
+  {
+   "workload": "W4",
+   "rep": 4,
+   "order": [
+    "P1",
+    "M0",
+    "M1",
+    "M2"
+   ]
+  },
+  {
+   "workload": "W4",
+   "rep": 5,
+   "order": [
+    "M0",
+    "M1",
+    "M2",
+    "P1"
+   ]
+  },
+  {
+   "workload": "W5",
+   "rep": 1,
+   "order": [
+    "M0",
+    "M1",
+    "M2",
+    "P1"
+   ]
+  },
+  {
+   "workload": "W5",
+   "rep": 2,
+   "order": [
+    "M1",
+    "M2",
+    "P1",
+    "M0"
+   ]
+  },
+  {
+   "workload": "W5",
+   "rep": 3,
+   "order": [
+    "M2",
+    "P1",
+    "M0",
+    "M1"
+   ]
+  },
+  {
+   "workload": "W5",
+   "rep": 4,
+   "order": [
+    "P1",
+    "M0",
+    "M1",
+    "M2"
+   ]
+  },
+  {
+   "workload": "W5",
+   "rep": 5,
+   "order": [
+    "M0",
+    "M1",
+    "M2",
+    "P1"
+   ]
+  }
+ ],
+ "storage": {
+  "M0/seed": {
+   "students": {
+    "data": 1340000,
+    "storage": 270336,
+    "index": 536576
+   },
+   "courses": {
+    "data": 24300,
+    "storage": 12288,
+    "index": 24576
+   },
+   "enrolments": {
+    "data": 16269789,
+    "storage": 3178496,
+    "index": 11276288
+   },
+   "audit_events": {
+    "data": 0,
+    "storage": 4096,
+    "index": 4096
+   }
+  },
+  "M1/seed": {
+   "students": {
+    "data": 1340000,
+    "storage": 270336,
+    "index": 798720
+   },
+   "courses": {
+    "data": 24300,
+    "storage": 12288,
+    "index": 32768
+   },
+   "enrolments": {
+    "data": 16269789,
+    "storage": 3190784,
+    "index": 19521536
+   },
+   "audit_events": {
+    "data": 0,
+    "storage": 4096,
+    "index": 12288
+   }
+  },
+  "M2/seed": {
+   "students": {
+    "data": 1340000,
+    "storage": 4096,
+    "index": 548864
+   },
+   "courses": {
+    "data": 24300,
+    "storage": 4096,
+    "index": 24576
+   },
+   "enrolments": {
+    "data": 16269789,
+    "storage": 3190784,
+    "index": 17653760
+   },
+   "audit_events": {
+    "data": 0,
+    "storage": 4096,
+    "index": 12288
+   }
+  },
+  "P1/seed": {
+   "students": {
+    "data": 974848,
+    "storage": 974848,
+    "index": 335872
+   },
+   "courses": {
+    "data": 57344,
+    "storage": 57344,
+    "index": 16384
+   },
+   "enrolments": {
+    "data": 9150464,
+    "storage": 9150464,
+    "index": 19087360
+   },
+   "audit_events": {
+    "data": 8192,
+    "storage": 8192,
+    "index": 16384
+   }
+  },
+  "M0/after_W1": {
+   "students": {
+    "data": 1340000,
+    "storage": 282624,
+    "index": 561152
+   },
+   "courses": {
+    "data": 24300,
+    "storage": 24576,
+    "index": 49152
+   },
+   "enrolments": {
+    "data": 17079789,
+    "storage": 4366336,
+    "index": 22802432
+   },
+   "audit_events": {
+    "data": 575000,
+    "storage": 925696,
+    "index": 835584
+   }
+  },
+  "M1/after_W1": {
+   "students": {
+    "data": 1340000,
+    "storage": 282624,
+    "index": 823296
+   },
+   "courses": {
+    "data": 24300,
+    "storage": 24576,
+    "index": 57344
+   },
+   "enrolments": {
+    "data": 17079789,
+    "storage": 4509696,
+    "index": 44691456
+   },
+   "audit_events": {
+    "data": 575000,
+    "storage": 1007616,
+    "index": 4579328
+   }
+  },
+  "M2/after_W1": {
+   "students": {
+    "data": 1340000,
+    "storage": 282624,
+    "index": 823296
+   },
+   "courses": {
+    "data": 24300,
+    "storage": 24576,
+    "index": 57344
+   },
+   "enrolments": {
+    "data": 17079789,
+    "storage": 4612096,
+    "index": 44294144
+   },
+   "audit_events": {
+    "data": 575000,
+    "storage": 1073152,
+    "index": 4567040
+   }
+  },
+  "P1/after_W1": {
+   "students": {
+    "data": 974848,
+    "storage": 974848,
+    "index": 335872
+   },
+   "courses": {
+    "data": 57344,
+    "storage": 57344,
+    "index": 16384
+   },
+   "enrolments": {
+    "data": 9175040,
+    "storage": 9175040,
+    "index": 20045824
+   },
+   "audit_events": {
+    "data": 376832,
+    "storage": 376832,
+    "index": 720896
+   }
+  }
+ },
+ "plans": {
+  "M0/W2": "IXSCAN w2_student docsExamined=10",
+  "M0/W3": "IXSCAN w3_course_sem docsExamined=100",
+  "M0/W5": "IXSCAN w3_course_sem docsExamined=100",
+  "M1/W2": "IXSCAN w2_student docsExamined=10",
+  "M1/W3": "IXSCAN w3_course_sem docsExamined=100",
+  "M1/W5": "IXSCAN w3_course_sem docsExamined=100",
+  "M2/W2": "IXSCAN w2_student docsExamined=10",
+  "M2/W3": "IXSCAN w3_course_sem docsExamined=100",
+  "M2/W5": "IXSCAN w3_course_sem docsExamined=355",
+  "P1/W2": "Index Scan using w2_student on enrolments",
+  "P1/W3": "->  Index Scan using w3_course_sem on enrolments",
+  "P1/W5": "->  Index Scan using w3_course_sem on enrolments"
+ },
+ "finished": "2026-11-26T22:25:57"
+}

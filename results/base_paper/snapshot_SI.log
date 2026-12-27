@@ -1,0 +1,73 @@
+Unable to find image 'eclipse-temurin:21-jre' locally
+21-jre: Pulling from library/eclipse-temurin
+cb456b7bdd30: Pulling fs layer
+d9711e48cf8a: Pulling fs layer
+d853b993c8bb: Pulling fs layer
+e1f2eae4d0f1: Pulling fs layer
+61b2426cea91: Pulling fs layer
+068d49f877e0: Pulling fs layer
+cb456b7bdd30: Download complete
+e1f2eae4d0f1: Download complete
+068d49f877e0: Download complete
+d9711e48cf8a: Download complete
+cb456b7bdd30: Pull complete
+d9711e48cf8a: Pull complete
+1deb4dd3971f: Download complete
+e4a6af8a443a: Download complete
+61b2426cea91: Download complete
+d853b993c8bb: Download complete
+d853b993c8bb: Pull complete
+e1f2eae4d0f1: Pull complete
+068d49f877e0: Pull complete
+61b2426cea91: Pull complete
+Digest: sha256:6685f53f44eb3e4878625c6995e05384066e9d400df2eb18fcc7888740492ec7
+Status: Downloaded newer image for eclipse-temurin:21-jre
+TLC2 Version 2.20 of Day Month 20?? (rev: 3bc8fa1)
+Warning: Please run the Java VM, which executes TLC with a throughput optimized garbage collector, by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 118 and seed -7473486284795310921 with 10 workers on 10 cores with 5952MB heap and 64MB offheap memory [pid: 1] (Linux 7.0.14-linuxkit aarch64, Eclipse Adoptium 21.0.13.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file /w/MCMultiShardTxn.tla
+Parsing file /w/MultiShardTxn.tla
+Parsing file /tmp/tlc-14197292986308405357/_TLCTrace.tla (jar:file:/w/lib/tla2tools-v1.8.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /tmp/tlc-14197292986308405357/Integers.tla (jar:file:/w/lib/tla2tools-v1.8.jar!/tla2sany/StandardModules/Integers.tla)
+Parsing file /tmp/tlc-14197292986308405357/Sequences.tla (jar:file:/w/lib/tla2tools-v1.8.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-14197292986308405357/FiniteSets.tla (jar:file:/w/lib/tla2tools-v1.8.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /w/Util.tla
+Parsing file /tmp/tlc-14197292986308405357/TLC.tla (jar:file:/w/lib/tla2tools-v1.8.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-14197292986308405357/Naturals.tla (jar:file:/w/lib/tla2tools-v1.8.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-14197292986308405357/Functions.tla (jar:file:/w/lib/CommunityModules-deps.jar!/Functions.tla)
+Parsing file /w/ClientCentric.tla
+Parsing file /w/Storage.tla
+Parsing file /tmp/tlc-14197292986308405357/Folds.tla (jar:file:/w/lib/CommunityModules-deps.jar!/Folds.tla)
+Parsing file /tmp/tlc-14197292986308405357/TLCExt.tla (jar:file:/w/lib/tla2tools-v1.8.jar!/tla2sany/StandardModules/TLCExt.tla)
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module Folds
+Semantic processing of module Functions
+Semantic processing of module Util
+Semantic processing of module TLC
+Semantic processing of module ClientCentric
+Semantic processing of module Storage
+Semantic processing of module MultiShardTxn
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module MCMultiShardTxn
+Starting... (2026-12-05 12:53:31)
+Warning: The set Router has been defined to be a symmetry set but contains less than two elements.
+Computing initial states...
+Finished computing initial states: 2 states generated, with 1 of them distinct at 2026-12-05 12:53:31.
+Progress(14) at 2026-12-05 12:53:34: 432,069 states generated (432,069 s/min), 103,062 distinct states found (103,062 ds/min), 44,058 states left on queue.
+Progress(24) at 2026-12-05 12:54:34: 15,518,559 states generated (15,086,490 s/min), 2,639,169 distinct states found (2,536,107 ds/min), 511,987 states left on queue.
+Progress(27) at 2026-12-05 12:55:34: 29,886,430 states generated (14,367,871 s/min), 4,910,620 distinct states found (2,271,451 ds/min), 658,576 states left on queue.
+Progress(31) at 2026-12-05 12:56:34: 42,912,536 states generated (13,026,106 s/min), 7,021,849 distinct states found (2,111,229 ds/min), 557,678 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 1.9E-5
+  based on the actual fingerprints:  val = 9.4E-6
+50634224 states generated, 8454961 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 35.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 10 and the 95th percentile is 3).
+Finished in 03min 56s at (2026-12-05 12:57:28)

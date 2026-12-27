@@ -1,0 +1,86 @@
+{
+ "variants": {
+  "A0": [
+   "M1 complete",
+   true,
+   true,
+   true,
+   true
+  ],
+  "A1": [
+   "without validator",
+   false,
+   true,
+   true,
+   true
+  ],
+  "A2": [
+   "without unique business indexes",
+   true,
+   false,
+   true,
+   true
+  ],
+  "A3": [
+   "without reference check",
+   true,
+   true,
+   true,
+   false
+  ],
+  "A4": [
+   "without transaction (two separate writes)",
+   true,
+   true,
+   false,
+   true
+  ],
+  "A5": [
+   "no integrity controls (= M0 behaviour)",
+   false,
+   false,
+   false,
+   false
+  ]
+ },
+ "probes": {
+  "A0": {
+   "invalid_status": "REJECT:validation(validator)",
+   "duplicate_key": "REJECT:duplicate(index)",
+   "missing_student": "REJECT:reference(adapter)",
+   "atomicity": "ROLLED_BACK"
+  },
+  "A1": {
+   "invalid_status": "ACCEPT",
+   "duplicate_key": "REJECT:duplicate(index)",
+   "missing_student": "REJECT:reference(adapter)",
+   "atomicity": "ROLLED_BACK"
+  },
+  "A2": {
+   "invalid_status": "REJECT:validation(validator)",
+   "duplicate_key": "ACCEPT",
+   "missing_student": "REJECT:reference(adapter)",
+   "atomicity": "ROLLED_BACK"
+  },
+  "A3": {
+   "invalid_status": "REJECT:validation(validator)",
+   "duplicate_key": "REJECT:duplicate(index)",
+   "missing_student": "ACCEPT",
+   "atomicity": "ROLLED_BACK"
+  },
+  "A4": {
+   "invalid_status": "REJECT:validation(validator)",
+   "duplicate_key": "REJECT:duplicate(index)",
+   "missing_student": "REJECT:reference(adapter)",
+   "atomicity": "PARTIAL(enr=1,aud=0)"
+  },
+  "A5": {
+   "invalid_status": "ACCEPT",
+   "duplicate_key": "ACCEPT",
+   "missing_student": "ACCEPT",
+   "atomicity": "PARTIAL(enr=1,aud=0)"
+  }
+ },
+ "ops": 5000,
+ "reps": 5
+}

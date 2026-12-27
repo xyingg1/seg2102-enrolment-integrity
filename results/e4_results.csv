@@ -1,0 +1,145 @@
+config,test_id,group,rule,expected,actual,layer,post_state,verdict
+M0,V01,Valid writes,I1-I8,ACCEPT,ACCEPT,,enrolments=1; audits=1; date_type=datetime,as expected
+M0,V02,Valid writes,I3,ACCEPT,ACCEPT,,one row changed,as expected
+M0,V03,Valid writes,I3,ACCEPT,ACCEPT,,credits type=int,as expected
+M0,V04,Valid writes,I3,ACCEPT,ACCEPT,,credits type=int,as expected
+M0,R01,Required and type,I1,ACCEPT,ACCEPT,,,as expected
+M0,R02,Required and type,I1,ACCEPT,ACCEPT,,,as expected
+M0,R03,Required and type,I2,ACCEPT,ACCEPT,,credits type=str,as expected
+M0,R04,Required and type,I2,ACCEPT,ACCEPT,,date stored as string,as expected
+M0,R05,Required and type,I1,ACCEPT,ACCEPT,,,as expected
+M0,D01,Value rules,I3,ACCEPT,ACCEPT,,,as expected
+M0,D02,Value rules,I3,ACCEPT,ACCEPT,,credits type=int,as expected
+M0,D03,Value rules,I3,ACCEPT,ACCEPT,,credits type=int,as expected
+M0,D04,Value rules,I3,ACCEPT,ACCEPT,,,as expected
+M0,D05,Value rules,I3,ACCEPT,ACCEPT,,,as expected
+M0,U01,Uniqueness,I4,ACCEPT,ACCEPT,,,as expected
+M0,U02,Uniqueness,I4,ACCEPT,ACCEPT,,credits type=int,as expected
+M0,U03,Uniqueness,I4,ACCEPT,ACCEPT,,,as expected
+M0,U04,Uniqueness,I5,ACCEPT,ACCEPT,,enrolments=1; audits=1,as expected
+M0,F01,References,I6,ACCEPT,ACCEPT,,enrolments=1; audits=1,as expected
+M0,F02,References,I6,ACCEPT,ACCEPT,,enrolments=1; audits=1,as expected
+M0,F03,References,I6,ACCEPT,ACCEPT,,dangling enrolment persists,as expected
+M0,C01,Concurrency,I5,MEASURE,10_COMMIT,,enrolments=10; audits=10; commits=10,as expected
+M0,T01,Atomicity,I7,PARTIAL,PARTIAL,none,enrolments=1; audits=0,as expected
+M0,T02,Atomicity,"I7, I8",BOTH_PERSIST,BOTH_PERSIST,,enrolments=1; audits=1,as expected
+M0,S01,Reporting security,Access,N/A (projection on source),N/A,no view; safe projection on source,,as expected
+M0,S02,Reporting security,Access,ALLOW,ALLOW,,"rows=5; fields=['course_id', 'enrolment_date', 'enrolment_id', 'semester', 'status', 'student_id']",as expected
+M0,S03,Reporting security,Access,ALLOW,ALLOW,,"rows=5; fields=['email', 'name']",as expected
+M0,S04,Reporting security,Access,DENY,DENY,permission,,as expected
+M0,S05,Reporting security,Access,DENY,DENY,permission,,as expected
+M0,S06,Reporting security,Access,DENY,DENY,permission,,as expected
+M0,S07,Reporting security,Access,N/A,N/A,no view,,as expected
+M0,S08,Reporting security,Access,DENY,DENY,permission,,as expected
+M0,S09,Reporting security,Access,DENY,DENY,permission,,as expected
+M0,P01,Privilege boundary,Access,DENY,DENY,permission,,as expected
+M0,P02,Privilege boundary,Access,DENY,DENY,permission,,as expected
+M0,P03,Privilege boundary,Access,N/A,DENY,permission,,differs
+M1,V01,Valid writes,I1-I8,ACCEPT,ACCEPT,,enrolments=1; audits=1; date_type=datetime,as expected
+M1,V02,Valid writes,I3,ACCEPT,ACCEPT,,one row changed,as expected
+M1,V03,Valid writes,I3,ACCEPT,ACCEPT,,credits type=int,as expected
+M1,V04,Valid writes,I3,ACCEPT,ACCEPT,,credits type=int,as expected
+M1,R01,Required and type,I1,REJECT,REJECT,validation(validator),,as expected
+M1,R02,Required and type,I1,REJECT,REJECT,validation(validator),,as expected
+M1,R03,Required and type,I2,REJECT,REJECT,validation(validator),,as expected
+M1,R04,Required and type,I2,REJECT,REJECT,validation(validator),,as expected
+M1,R05,Required and type,I1,REJECT,REJECT,validation(validator),,as expected
+M1,D01,Value rules,I3,REJECT,REJECT,validation(validator),,as expected
+M1,D02,Value rules,I3,REJECT,REJECT,validation(validator),,as expected
+M1,D03,Value rules,I3,REJECT,REJECT,validation(validator),,as expected
+M1,D04,Value rules,I3,REJECT,REJECT,validation(validator),,as expected
+M1,D05,Value rules,I3,REJECT,REJECT,validation(validator),,as expected
+M1,U01,Uniqueness,I4,REJECT,REJECT,duplicate(index),,as expected
+M1,U02,Uniqueness,I4,REJECT,REJECT,duplicate(index),,as expected
+M1,U03,Uniqueness,I4,REJECT,REJECT,duplicate(index),,as expected
+M1,U04,Uniqueness,I5,REJECT,REJECT,duplicate(index),enrolments=0; audits=0,as expected
+M1,F01,References,I6,REJECT,REJECT,reference(adapter),enrolments=0; audits=0,as expected
+M1,F02,References,I6,REJECT,REJECT,reference(adapter),enrolments=0; audits=0,as expected
+M1,F03,References,I6,BYPASS_ACCEPTS,BYPASS_ACCEPTS,,dangling enrolment persists,as expected
+M1,C01,Concurrency,I5,ONE_COMMITS,ONE_COMMITS,duplicate(index),enrolments=1; audits=1; commits=1,as expected
+M1,T01,Atomicity,I7,NEITHER_PERSISTS,NEITHER_PERSISTS,transaction abort,enrolments=0; audits=0,as expected
+M1,T02,Atomicity,"I7, I8",BOTH_PERSIST,BOTH_PERSIST,,enrolments=1; audits=1,as expected
+M1,S01,Reporting security,Access,N/A (projection on source),N/A,no view; safe projection on source,,as expected
+M1,S02,Reporting security,Access,ALLOW,ALLOW,,"rows=5; fields=['course_id', 'enrolment_date', 'enrolment_id', 'semester', 'status', 'student_id']",as expected
+M1,S03,Reporting security,Access,ALLOW,ALLOW,,"rows=5; fields=['email', 'name']",as expected
+M1,S04,Reporting security,Access,DENY,DENY,permission,,as expected
+M1,S05,Reporting security,Access,DENY,DENY,permission,,as expected
+M1,S06,Reporting security,Access,DENY,DENY,permission,,as expected
+M1,S07,Reporting security,Access,N/A,N/A,no view,,as expected
+M1,S08,Reporting security,Access,DENY,DENY,permission,,as expected
+M1,S09,Reporting security,Access,DENY,DENY,permission,,as expected
+M1,P01,Privilege boundary,Access,DENY,DENY,permission,,as expected
+M1,P02,Privilege boundary,Access,DENY,DENY,permission,,as expected
+M1,P03,Privilege boundary,Access,DENY,DENY,permission,,as expected
+M2,V01,Valid writes,I1-I8,ACCEPT,ACCEPT,,enrolments=1; audits=1; date_type=datetime,as expected
+M2,V02,Valid writes,I3,ACCEPT,ACCEPT,,one row changed,as expected
+M2,V03,Valid writes,I3,ACCEPT,ACCEPT,,credits type=int,as expected
+M2,V04,Valid writes,I3,ACCEPT,ACCEPT,,credits type=int,as expected
+M2,R01,Required and type,I1,REJECT,REJECT,validation(validator),,as expected
+M2,R02,Required and type,I1,REJECT,REJECT,validation(validator),,as expected
+M2,R03,Required and type,I2,REJECT,REJECT,validation(validator),,as expected
+M2,R04,Required and type,I2,REJECT,REJECT,validation(validator),,as expected
+M2,R05,Required and type,I1,REJECT,REJECT,validation(validator),,as expected
+M2,D01,Value rules,I3,REJECT,REJECT,validation(validator),,as expected
+M2,D02,Value rules,I3,REJECT,REJECT,validation(validator),,as expected
+M2,D03,Value rules,I3,REJECT,REJECT,validation(validator),,as expected
+M2,D04,Value rules,I3,REJECT,REJECT,validation(validator),,as expected
+M2,D05,Value rules,I3,REJECT,REJECT,validation(validator),,as expected
+M2,U01,Uniqueness,I4,REJECT,REJECT,duplicate(index),,as expected
+M2,U02,Uniqueness,I4,REJECT,REJECT,duplicate(index),,as expected
+M2,U03,Uniqueness,I4,REJECT,REJECT,duplicate(index),,as expected
+M2,U04,Uniqueness,I5,REJECT,REJECT,duplicate(index),enrolments=0; audits=0,as expected
+M2,F01,References,I6,REJECT,REJECT,reference(adapter),enrolments=0; audits=0,as expected
+M2,F02,References,I6,REJECT,REJECT,reference(adapter),enrolments=0; audits=0,as expected
+M2,F03,References,I6,BYPASS_ACCEPTS,BYPASS_ACCEPTS,,dangling enrolment persists,as expected
+M2,C01,Concurrency,I5,ONE_COMMITS,ONE_COMMITS,duplicate(index),enrolments=1; audits=1; commits=1,as expected
+M2,T01,Atomicity,I7,NEITHER_PERSISTS,NEITHER_PERSISTS,transaction abort,enrolments=0; audits=0,as expected
+M2,T02,Atomicity,"I7, I8",BOTH_PERSIST,BOTH_PERSIST,,enrolments=1; audits=1,as expected
+M2,S01,Reporting security,Access,ALLOW,ALLOW,,"rows=5; fields=['course_id', 'enrolment_id', 'semester', 'status', 'student_id']",as expected
+M2,S02,Reporting security,Access,DENY,DENY,permission,,as expected
+M2,S03,Reporting security,Access,DENY,DENY,permission,,as expected
+M2,S04,Reporting security,Access,DENY,DENY,permission,,as expected
+M2,S05,Reporting security,Access,DENY,DENY,permission,,as expected
+M2,S06,Reporting security,Access,DENY,DENY,permission,,as expected
+M2,S07,Reporting security,Access,DENY,DENY,permission,,as expected
+M2,S08,Reporting security,Access,DENY,DENY,permission,,as expected
+M2,S09,Reporting security,Access,DENY,DENY,permission,,as expected
+M2,P01,Privilege boundary,Access,DENY,DENY,permission,,as expected
+M2,P02,Privilege boundary,Access,DENY,DENY,permission,,as expected
+M2,P03,Privilege boundary,Access,DENY,DENY,permission,,as expected
+P1,V01,Valid writes,I1-I8,ACCEPT,ACCEPT,,enrolments=1; audits=1,as expected
+P1,V02,Valid writes,I3,ACCEPT,ACCEPT,,one row changed,as expected
+P1,V03,Valid writes,I3,ACCEPT,ACCEPT,,stored integer 1,as expected
+P1,V04,Valid writes,I3,ACCEPT,ACCEPT,,stored integer 4,as expected
+P1,R01,Required and type,I1,REJECT,REJECT,validation(constraint),,as expected
+P1,R02,Required and type,I1,REJECT,REJECT,validation(constraint),,as expected
+P1,R03,Required and type,I2,REJECT,ACCEPT,,stored integer 3 (string coerced by server),differs
+P1,R04,Required and type,I2,REJECT,REJECT,validation(type),,as expected
+P1,R05,Required and type,I1,REJECT,REJECT,validation(constraint),,as expected
+P1,D01,Value rules,I3,REJECT,REJECT,validation(constraint),,as expected
+P1,D02,Value rules,I3,REJECT,REJECT,validation(constraint),,as expected
+P1,D03,Value rules,I3,REJECT,REJECT,validation(constraint),,as expected
+P1,D04,Value rules,I3,REJECT,REJECT,validation(constraint),,as expected
+P1,D05,Value rules,I3,REJECT,REJECT,validation(constraint),,as expected
+P1,U01,Uniqueness,I4,REJECT,REJECT,duplicate(constraint),,as expected
+P1,U02,Uniqueness,I4,REJECT,REJECT,duplicate(constraint),,as expected
+P1,U03,Uniqueness,I4,REJECT,REJECT,duplicate(constraint),,as expected
+P1,U04,Uniqueness,I5,REJECT,REJECT,duplicate(constraint),enrolments=0; audits=0,as expected
+P1,F01,References,I6,REJECT,REJECT,reference(constraint),enrolments=0; audits=0,as expected
+P1,F02,References,I6,REJECT,REJECT,reference(constraint),enrolments=0; audits=0,as expected
+P1,F03,References,I6,REJECT,REJECT,reference(constraint),nothing stored,as expected
+P1,C01,Concurrency,I5,ONE_COMMITS,ONE_COMMITS,duplicate(constraint),enrolments=1; audits=1; commits=1,as expected
+P1,T01,Atomicity,I7,NEITHER_PERSISTS,NEITHER_PERSISTS,transaction abort,enrolments=0; audits=0,as expected
+P1,T02,Atomicity,"I7, I8",BOTH_PERSIST,BOTH_PERSIST,,enrolments=1; audits=1,as expected
+P1,S01,Reporting security,Access,ALLOW,ALLOW,,rows=5; columns=5 (approved only),as expected
+P1,S02,Reporting security,Access,DENY,DENY,permission,,as expected
+P1,S03,Reporting security,Access,DENY,DENY,permission,,as expected
+P1,S04,Reporting security,Access,DENY,DENY,permission,,as expected
+P1,S05,Reporting security,Access,DENY,DENY,permission,,as expected
+P1,S06,Reporting security,Access,DENY,DENY,permission,,as expected
+P1,S07,Reporting security,Access,DENY,DENY,permission,view definition unchanged,as expected
+P1,S08,Reporting security,Access,DENY,DENY,permission,,as expected
+P1,S09,Reporting security,Access,DENY,DENY,permission(auth),,as expected
+P1,P01,Privilege boundary,Access,DENY,DENY,permission,,as expected
+P1,P02,Privilege boundary,Access,DENY,DENY,permission,,as expected
+P1,P03,Privilege boundary,Access,N/A,N/A,no equivalent bypass option,,as expected

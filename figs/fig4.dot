@@ -1,0 +1,14 @@
+digraph G { rankdir=TB; nodesep=0.2; ranksep=0.16; bgcolor=white;
+node [shape=box, style="rounded,filled", fillcolor="#EEF3FA", color="#2F5597", fontname="Liberation Serif", fontsize=10, margin="0.08,0.02", height=0.28];
+edge [fontname="Liberation Serif", fontsize=8.5, color="#404040", arrowsize=0.6];
+s [label="Request (enrolment + audit IDs)"]; t [label="Start session transaction\n(read: snapshot, write: majority)"];
+q1 [label="Student exists?", shape=diamond, style=filled, fillcolor="#FFF4DE", color="#B7791F", height=0.4];
+q2 [label="Course exists?", shape=diamond, style=filled, fillcolor="#FFF4DE", color="#B7791F", height=0.4];
+i1 [label="Insert enrolment (validator, unique indexes)"]; i2 [label="Insert CREATE audit event"];
+c [label="Commit", fillcolor="#E8F5E9", color="#2E7D32"];
+ab [label="Abort; return error category", fillcolor="#FDECEA", color="#C00000"];
+rt [label="TransientTransactionError?\nretry ≤3, same IDs", fillcolor="#FFFFFF"];
+s->t->q1; q1->q2 [label=" yes"]; q2->i1 [label=" yes"]; i1->i2->c;
+q1->ab [label=" no"]; q2->ab [label=" no"]; i1->ab [label=" rejected"]; i2->ab [label=" failure"];
+ab->rt [style=dashed]; rt->t [style=dashed, label=" retry", constraint=false];
+}

@@ -1,0 +1,801 @@
+{
+  "note": "Dataset validation only; not a database performance or security result.",
+  "profiles": [
+    {
+      "profile": "10k",
+      "passed": 51,
+      "failed": 0,
+      "checks": [
+        {
+          "check": "checksum courses.csv",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum courses.jsonl",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum enrolments.csv",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum enrolments.jsonl",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum students.csv",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum students.jsonl",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum test_cases.csv",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum w1_trace.csv",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum w1_trace.jsonl",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum workload_keys.json",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "students: CSV and JSONL hold the same records",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "courses: CSV and JSONL hold the same records",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolments: CSV and JSONL hold the same records",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace: CSV and JSONL hold the same records",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "row counts match manifest",
+          "passed": true,
+          "detail": "1000/100/10000/10000"
+        },
+        {
+          "check": "student_id unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "course_id unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolment_id unique in seed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolment_id unique across seed and W1 trace",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "audit_id unique in W1 trace",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "students.student_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "students: no empty or null values",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "courses.course_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "courses: no empty or null values",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolments.student_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolments.course_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolments.enrolment_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolments: no empty or null values",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace.student_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace.course_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace.enrolment_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace.audit_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace: no empty or null values",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "programme values allowed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "credits are integers 1-4",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "seed: status values allowed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "seed: semester format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "seed: enrolment_date is ISO 8601 UTC",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "seed: every student_id exists",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "seed: every course_id exists",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace: status values allowed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace: semester format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace: enrolment_date is ISO 8601 UTC",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace: every student_id exists",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace: every course_id exists",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "compound key unique in seed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "compound key unique in W1 trace",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace never collides with seed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "each student has exactly 10 seed enrolments",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W4 targets are ACTIVE seed enrolments",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W4 repetition sets are disjoint",
+          "passed": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "profile": "100k",
+      "passed": 51,
+      "failed": 0,
+      "checks": [
+        {
+          "check": "checksum courses.csv",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum courses.jsonl",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum enrolments.csv",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum enrolments.jsonl",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum students.csv",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum students.jsonl",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum test_cases.csv",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum w1_trace.csv",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum w1_trace.jsonl",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum workload_keys.json",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "students: CSV and JSONL hold the same records",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "courses: CSV and JSONL hold the same records",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolments: CSV and JSONL hold the same records",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace: CSV and JSONL hold the same records",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "row counts match manifest",
+          "passed": true,
+          "detail": "10000/300/100000/100000"
+        },
+        {
+          "check": "student_id unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "course_id unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolment_id unique in seed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolment_id unique across seed and W1 trace",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "audit_id unique in W1 trace",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "students.student_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "students: no empty or null values",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "courses.course_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "courses: no empty or null values",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolments.student_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolments.course_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolments.enrolment_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolments: no empty or null values",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace.student_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace.course_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace.enrolment_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace.audit_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace: no empty or null values",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "programme values allowed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "credits are integers 1-4",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "seed: status values allowed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "seed: semester format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "seed: enrolment_date is ISO 8601 UTC",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "seed: every student_id exists",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "seed: every course_id exists",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace: status values allowed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace: semester format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace: enrolment_date is ISO 8601 UTC",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace: every student_id exists",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace: every course_id exists",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "compound key unique in seed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "compound key unique in W1 trace",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace never collides with seed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "each student has exactly 10 seed enrolments",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W4 targets are ACTIVE seed enrolments",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W4 repetition sets are disjoint",
+          "passed": true,
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "profile": "r100k",
+      "passed": 53,
+      "failed": 0,
+      "checks": [
+        {
+          "check": "checksum courses.csv",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum courses.jsonl",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum enrolments.csv",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum enrolments.jsonl",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum students.csv",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum students.jsonl",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum test_cases.csv",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum w1_trace.csv",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum w1_trace.jsonl",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "checksum workload_keys.json",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "students: CSV and JSONL hold the same records",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "courses: CSV and JSONL hold the same records",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolments: CSV and JSONL hold the same records",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace: CSV and JSONL hold the same records",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "row counts match manifest",
+          "passed": true,
+          "detail": "10000/300/100165/100000"
+        },
+        {
+          "check": "student_id unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "course_id unique",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolment_id unique in seed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolment_id unique across seed and W1 trace",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "audit_id unique in W1 trace",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "students.student_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "students: no empty or null values",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "courses.course_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "courses: no empty or null values",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolments.student_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolments.course_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolments.enrolment_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "enrolments: no empty or null values",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace.student_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace.course_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace.enrolment_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace.audit_id format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "w1_trace: no empty or null values",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "programme values allowed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "credits are integers 1-4",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "seed: status values allowed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "seed: semester format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "seed: enrolment_date is ISO 8601 UTC",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "seed: every student_id exists",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "seed: every course_id exists",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace: status values allowed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace: semester format",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace: enrolment_date is ISO 8601 UTC",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace: every student_id exists",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace: every course_id exists",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "compound key unique in seed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "compound key unique in W1 trace",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W1 trace never collides with seed",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "each student has 6-14 seed enrolments",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "course popularity is skewed (busiest course >= 5x median)",
+          "passed": true,
+          "detail": "max 8342, median 126"
+        },
+        {
+          "check": "no ACTIVE enrolments in past semesters",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W4 targets are ACTIVE seed enrolments",
+          "passed": true,
+          "detail": ""
+        },
+        {
+          "check": "W4 repetition sets are disjoint",
+          "passed": true,
+          "detail": ""
+        }
+      ]
+    }
+  ]
+}

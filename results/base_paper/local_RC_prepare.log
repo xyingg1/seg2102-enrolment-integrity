@@ -1,0 +1,46 @@
+TLC2 Version 2.20 of Day Month 20?? (rev: 3bc8fa1)
+Warning: Please run the Java VM, which executes TLC with a throughput optimized garbage collector, by passing the "-XX:+UseParallelGC" property.
+(Use the -nowarning option to disable this warning.)
+Running breadth-first search Model-Checking with fp 4 and seed 8726238409865183895 with 10 workers on 10 cores with 5952MB heap and 64MB offheap memory [pid: 1] (Linux 7.0.14-linuxkit aarch64, Eclipse Adoptium 21.0.13.1 x86_64, MSBDiskFPSet, DiskStateQueue).
+Parsing file /w/MCMultiShardTxn.tla
+Parsing file /w/MultiShardTxn.tla
+Parsing file /tmp/tlc-6838623255284170675/_TLCTrace.tla (jar:file:/w/lib/tla2tools-v1.8.jar!/tla2sany/StandardModules/_TLCTrace.tla)
+Parsing file /tmp/tlc-6838623255284170675/Integers.tla (jar:file:/w/lib/tla2tools-v1.8.jar!/tla2sany/StandardModules/Integers.tla)
+Parsing file /tmp/tlc-6838623255284170675/Sequences.tla (jar:file:/w/lib/tla2tools-v1.8.jar!/tla2sany/StandardModules/Sequences.tla)
+Parsing file /tmp/tlc-6838623255284170675/FiniteSets.tla (jar:file:/w/lib/tla2tools-v1.8.jar!/tla2sany/StandardModules/FiniteSets.tla)
+Parsing file /w/Util.tla
+Parsing file /tmp/tlc-6838623255284170675/TLC.tla (jar:file:/w/lib/tla2tools-v1.8.jar!/tla2sany/StandardModules/TLC.tla)
+Parsing file /tmp/tlc-6838623255284170675/Naturals.tla (jar:file:/w/lib/tla2tools-v1.8.jar!/tla2sany/StandardModules/Naturals.tla)
+Parsing file /tmp/tlc-6838623255284170675/Functions.tla (jar:file:/w/lib/CommunityModules-deps.jar!/Functions.tla)
+Parsing file /w/ClientCentric.tla
+Parsing file /w/Storage.tla
+Parsing file /tmp/tlc-6838623255284170675/Folds.tla (jar:file:/w/lib/CommunityModules-deps.jar!/Folds.tla)
+Parsing file /tmp/tlc-6838623255284170675/TLCExt.tla (jar:file:/w/lib/tla2tools-v1.8.jar!/tla2sany/StandardModules/TLCExt.tla)
+Semantic processing of module Naturals
+Semantic processing of module Integers
+Semantic processing of module Sequences
+Semantic processing of module FiniteSets
+Semantic processing of module Folds
+Semantic processing of module Functions
+Semantic processing of module Util
+Semantic processing of module TLC
+Semantic processing of module ClientCentric
+Semantic processing of module Storage
+Semantic processing of module MultiShardTxn
+Semantic processing of module TLCExt
+Semantic processing of module _TLCTrace
+Semantic processing of module MCMultiShardTxn
+Starting... (2026-12-05 12:57:29)
+Warning: The set Router has been defined to be a symmetry set but contains less than two elements.
+Computing initial states...
+Finished computing initial states: 2 states generated, with 1 of them distinct at 2026-12-05 12:57:29.
+Progress(18) at 2026-12-05 12:57:32: 507,576 states generated (507,576 s/min), 99,670 distinct states found (99,670 ds/min), 31,825 states left on queue.
+Model checking completed. No error has been found.
+  Estimates of the probability that TLC did not check all reachable states
+  because two distinct states had the same fingerprint:
+  calculated (optimistic):  val = 9.9E-7
+  based on the actual fingerprints:  val = 6.9E-8
+11248638 states generated, 1967907 distinct states found, 0 states left on queue.
+The depth of the complete state graph search is 35.
+The average outdegree of the complete state graph is 1 (minimum is 0, the maximum 10 and the 95th percentile is 3).
+Finished in 51s at (2026-12-05 12:58:20)

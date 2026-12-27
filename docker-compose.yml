@@ -1,0 +1,28 @@
+# Main databases for M0, M1, M2 (MongoDB, one-member replica set "rs1") and P1 (PostgreSQL).
+# Start:  docker compose up -d      Stop: docker compose down      Wipe data: docker compose down -v
+services:
+  mongo:
+    image: mongo:8.0
+    container_name: seg_mongo
+    ports: ["27017:27017"]
+    entrypoint: ["bash", "-c"]
+    command:
+      - >
+        openssl rand -base64 756 > /tmp/kf && chmod 400 /tmp/kf && chown 999:999 /tmp/kf &&
+        chown -R 999:999 /data/db &&
+        exec gosu mongodb mongod --replSet rs1 --keyFile /tmp/kf --bind_ip_all --dbpath /data/db --wiredTigerCacheSizeGB 1
+    volumes: ["mongo_data:/data/db"]
+    deploy: {resources: {limits: {cpus: "2", memory: 3g}}}
+  postgres:
+    image: postgres:16
+    container_name: seg_postgres
+    ports: ["5433:5432"]
+    environment:
+      POSTGRES_USER: setup_admin
+      POSTGRES_PASSWORD: adminpw
+    command: postgres -c shared_buffers=1GB -c fsync=on -c synchronous_commit=on
+    volumes: ["pg_data:/var/lib/postgresql/data"]
+    deploy: {resources: {limits: {cpus: "2", memory: 3g}}}
+volumes:
+  mongo_data:
+  pg_data:

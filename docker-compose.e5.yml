@@ -1,0 +1,16 @@
+# E5 only: a three-member MongoDB replica set "rs3" (ports 27031-27033) inside one container.
+# Start: docker compose -f docker-compose.e5.yml up -d   then run the commands in the guide, Part 11.
+services:
+  mongo-rs3:
+    image: mongo:8.0
+    container_name: seg_mongo_rs3
+    ports: ["27031:27031", "27032:27032", "27033:27033"]
+    entrypoint: ["bash", "-c"]
+    command:
+      - >
+        openssl rand -base64 756 > /tmp/kf && chmod 400 /tmp/kf && chown 999:999 /tmp/kf &&
+        mkdir -p /data/r1 /data/r2 /data/r3 && chown -R 999:999 /data &&
+        for i in 1 2 3; do gosu mongodb mongod --replSet rs3 --port 2703$$i --bind_ip_all --dbpath /data/r$$i
+        --keyFile /tmp/kf --wiredTigerCacheSizeGB 0.5 --fork --logpath /data/r$$i.log; done &&
+        tail -f /data/r1.log
+    deploy: {resources: {limits: {cpus: "2", memory: 3g}}}

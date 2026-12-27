@@ -1,0 +1,30 @@
+{"variant": "A0", "desc": "M1 complete", "rep": 1, "median_ms": 1.1240005, "p95_ms": 1.46275205, "mean_ms": 1.1798221488, "throughput": 847.3043882425361}
+{"variant": "A1", "desc": "without validator", "rep": 1, "median_ms": 1.0838125, "p95_ms": 1.4119482500000002, "mean_ms": 1.1378396165999998, "throughput": 878.5693950485129}
+{"variant": "A2", "desc": "without unique business indexes", "rep": 1, "median_ms": 1.168875, "p95_ms": 1.4763381, "mean_ms": 1.2079234736, "throughput": 827.6110181954341}
+{"variant": "A3", "desc": "without reference check", "rep": 1, "median_ms": 0.766625, "p95_ms": 1.1404440500000002, "mean_ms": 0.8392172126000002, "throughput": 1190.8637409189491}
+{"variant": "A4", "desc": "without transaction (two separate writes)", "rep": 1, "median_ms": 2.235604, "p95_ms": 3.0538993500000005, "mean_ms": 2.1231885052, "throughput": 470.71200118439646}
+{"variant": "A5", "desc": "no integrity controls (= M0 behaviour)", "rep": 1, "median_ms": 0.719271, "p95_ms": 1.3927646000000005, "mean_ms": 0.8453921630000001, "throughput": 1182.0212325632406}
+{"variant": "A1", "desc": "without validator", "rep": 2, "median_ms": 1.092354, "p95_ms": 1.4642979000000003, "mean_ms": 1.1457985553999999, "throughput": 872.436729089005}
+{"variant": "A2", "desc": "without unique business indexes", "rep": 2, "median_ms": 1.074375, "p95_ms": 1.4051702, "mean_ms": 1.1188406294, "throughput": 893.4530506742574}
+{"variant": "A3", "desc": "without reference check", "rep": 2, "median_ms": 0.950542, "p95_ms": 1.7829244, "mean_ms": 1.0815236456, "throughput": 923.931139945062}
+{"variant": "A4", "desc": "without transaction (two separate writes)", "rep": 2, "median_ms": 2.5725625, "p95_ms": 3.21575625, "mean_ms": 2.4614782822, "throughput": 406.03233304493534}
+{"variant": "A5", "desc": "no integrity controls (= M0 behaviour)", "rep": 2, "median_ms": 1.3377295, "p95_ms": 1.7409021, "mean_ms": 1.2994976557999998, "throughput": 768.7788750943065}
+{"variant": "A0", "desc": "M1 complete", "rep": 2, "median_ms": 1.1415625, "p95_ms": 1.4696806, "mean_ms": 1.192799368, "throughput": 838.088987860635}
+{"variant": "A2", "desc": "without unique business indexes", "rep": 3, "median_ms": 1.124125, "p95_ms": 1.4808652500000001, "mean_ms": 1.2127623354, "throughput": 824.2734972791}
+{"variant": "A3", "desc": "without reference check", "rep": 3, "median_ms": 0.821187, "p95_ms": 1.3406375, "mean_ms": 0.903071862, "throughput": 1106.616771529672}
+{"variant": "A4", "desc": "without transaction (two separate writes)", "rep": 3, "median_ms": 2.0182705, "p95_ms": 3.04751875, "mean_ms": 2.0387880806000003, "throughput": 490.2050855653454}
+{"variant": "A5", "desc": "no integrity controls (= M0 behaviour)", "rep": 3, "median_ms": 1.229312, "p95_ms": 1.70423395, "mean_ms": 1.1791115795999998, "throughput": 847.2451037260229}
+{"variant": "A0", "desc": "M1 complete", "rep": 3, "median_ms": 1.1186665, "p95_ms": 1.4427875000000001, "mean_ms": 1.1690794464, "throughput": 855.087154281919}
+{"variant": "A1", "desc": "without validator", "rep": 3, "median_ms": 1.1559375, "p95_ms": 1.48104825, "mean_ms": 1.198162959, "throughput": 834.3410493402703}
+{"variant": "A3", "desc": "without reference check", "rep": 4, "median_ms": 0.7576045, "p95_ms": 1.0768107500000001, "mean_ms": 0.809129544, "throughput": 1235.2308337632917}
+{"variant": "A4", "desc": "without transaction (two separate writes)", "rep": 4, "median_ms": 2.1424165, "p95_ms": 3.11668335, "mean_ms": 2.0596614935999997, "throughput": 485.2078582302925}
+{"variant": "A5", "desc": "no integrity controls (= M0 behaviour)", "rep": 4, "median_ms": 0.7903545000000001, "p95_ms": 1.4367670000000003, "mean_ms": 0.8890555498000001, "throughput": 1123.8062508576065}
+{"variant": "A0", "desc": "M1 complete", "rep": 4, "median_ms": 1.0747915, "p95_ms": 1.4935041500000001, "mean_ms": 1.1437780480000002, "throughput": 873.9637121453633}
+{"variant": "A1", "desc": "without validator", "rep": 4, "median_ms": 1.1208335, "p95_ms": 1.53038955, "mean_ms": 1.200438854, "throughput": 832.72275672036}
+{"variant": "A2", "desc": "without unique business indexes", "rep": 4, "median_ms": 0.9994375, "p95_ms": 1.4181847500000002, "mean_ms": 1.0757728702, "throughput": 929.2321424929173}
+{"variant": "A4", "desc": "without transaction (two separate writes)", "rep": 5, "median_ms": 2.5612505, "p95_ms": 3.3711792000000003, "mean_ms": 2.4138444629999998, "throughput": 413.9791870928738}
+{"variant": "A5", "desc": "no integrity controls (= M0 behaviour)", "rep": 5, "median_ms": 1.3369375, "p95_ms": 1.76448395, "mean_ms": 1.2976949268, "throughput": 769.8299091362614}
+{"variant": "A0", "desc": "M1 complete", "rep": 5, "median_ms": 1.0875, "p95_ms": 1.4155545, "mean_ms": 1.1317119958, "throughput": 883.3251313621}
+{"variant": "A1", "desc": "without validator", "rep": 5, "median_ms": 1.091042, "p95_ms": 1.4097937500000002, "mean_ms": 1.1400947983999998, "throughput": 876.8330129688927}
+{"variant": "A2", "desc": "without unique business indexes", "rep": 5, "median_ms": 1.062479, "p95_ms": 1.3804191000000001, "mean_ms": 1.0976711536000001, "throughput": 910.7175956035511}
+{"variant": "A3", "desc": "without reference check", "rep": 5, "median_ms": 0.827667, "p95_ms": 1.4016101, "mean_ms": 0.9186226046, "throughput": 1087.7910466529697}

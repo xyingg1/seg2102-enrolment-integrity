@@ -1,0 +1,11 @@
+digraph G { rankdir=LR; nodesep=0.18; ranksep=0.35; bgcolor=white;
+node [shape=box, style="rounded,filled", fillcolor="#EEF3FA", color="#2F5597", fontname="Liberation Serif", fontsize=10, margin="0.07,0.03"];
+edge [fontname="Liberation Serif", fontsize=8.5, color="#404040", arrowsize=0.6];
+subgraph cluster_h { label="One host (2 vCPU)"; fontname="Liberation Serif"; fontsize=10; color="#7F7F7F"; style=dashed;
+ c [label="4 client threads\n+ visibility probe", fillcolor="#FFFFFF"];
+ p [label="Primary :27031", fillcolor="#E8F5E9", color="#2E7D32"];
+ s1 [label="Secondary :27032"]; s2 [label="Secondary :27033"]; }
+c -> p [label=" W1 (w:1 | majority)\n W5 (primary route)"];
+c -> s1 [label=" W5 (secondary route)", style=dashed];
+s1 -> p [label=" pull oplog", dir=back, fontsize=8]; s2 -> p [label=" pull oplog", dir=back, fontsize=8];
+}

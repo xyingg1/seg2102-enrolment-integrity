@@ -1,0 +1,142 @@
+[
+ {
+  "round": 1,
+  "config": "M0",
+  "total_med_ms": 0.46581249999999996,
+  "server_net_med_ms": 0.362,
+  "client_med_ms": 0.0871045
+ },
+ {
+  "round": 1,
+  "config": "M1",
+  "total_med_ms": 0.418354,
+  "server_net_med_ms": 0.336,
+  "client_med_ms": 0.080208
+ },
+ {
+  "round": 2,
+  "config": "M1",
+  "total_med_ms": 0.6038545,
+  "server_net_med_ms": 0.4585,
+  "client_med_ms": 0.14145799999999997
+ },
+ {
+  "round": 2,
+  "config": "M0",
+  "total_med_ms": 0.5384580000000001,
+  "server_net_med_ms": 0.398,
+  "client_med_ms": 0.13949999999999996
+ },
+ {
+  "round": 3,
+  "config": "M0",
+  "total_med_ms": 0.649,
+  "server_net_med_ms": 0.506,
+  "client_med_ms": 0.14087499999999997
+ },
+ {
+  "round": 3,
+  "config": "M1",
+  "total_med_ms": 0.454833,
+  "server_net_med_ms": 0.351,
+  "client_med_ms": 0.0895
+ },
+ {
+  "round": 4,
+  "config": "M1",
+  "total_med_ms": 0.642208,
+  "server_net_med_ms": 0.501,
+  "client_med_ms": 0.14133400000000004
+ },
+ {
+  "round": 4,
+  "config": "M0",
+  "total_med_ms": 0.585188,
+  "server_net_med_ms": 0.4445,
+  "client_med_ms": 0.13970799999999994
+ },
+ {
+  "round": 5,
+  "config": "M0",
+  "total_med_ms": 0.6387295,
+  "server_net_med_ms": 0.497,
+  "client_med_ms": 0.14108300000000001
+ },
+ {
+  "round": 5,
+  "config": "M1",
+  "total_med_ms": 0.585417,
+  "server_net_med_ms": 0.448,
+  "client_med_ms": 0.13991699999999996
+ },
+ {
+  "round": 6,
+  "config": "M1",
+  "total_med_ms": 0.6514789999999999,
+  "server_net_med_ms": 0.501,
+  "client_med_ms": 0.1426665
+ },
+ {
+  "round": 6,
+  "config": "M0",
+  "total_med_ms": 0.5286045,
+  "server_net_med_ms": 0.389,
+  "client_med_ms": 0.13954200000000005
+ },
+ {
+  "round": 7,
+  "config": "M0",
+  "total_med_ms": 0.635958,
+  "server_net_med_ms": 0.494,
+  "client_med_ms": 0.14112500000000006
+ },
+ {
+  "round": 7,
+  "config": "M1",
+  "total_med_ms": 0.5197499999999999,
+  "server_net_med_ms": 0.382,
+  "client_med_ms": 0.139541
+ },
+ {
+  "round": 8,
+  "config": "M1",
+  "total_med_ms": 0.6485004999999999,
+  "server_net_med_ms": 0.506,
+  "client_med_ms": 0.14164549999999998
+ },
+ {
+  "round": 8,
+  "config": "M0",
+  "total_med_ms": 0.5506044999999999,
+  "server_net_med_ms": 0.408,
+  "client_med_ms": 0.1398545
+ },
+ {
+  "round": 9,
+  "config": "M0",
+  "total_med_ms": 0.6286455,
+  "server_net_med_ms": 0.487,
+  "client_med_ms": 0.14104199999999995
+ },
+ {
+  "round": 9,
+  "config": "M1",
+  "total_med_ms": 0.532208,
+  "server_net_med_ms": 0.392,
+  "client_med_ms": 0.13970900000000008
+ },
+ {
+  "round": 10,
+  "config": "M1",
+  "total_med_ms": 0.6470625,
+  "server_net_med_ms": 0.505,
+  "client_med_ms": 0.14145799999999997
+ },
+ {
+  "round": 10,
+  "config": "M0",
+  "total_med_ms": 0.5275,
+  "server_net_med_ms": 0.388,
+  "client_med_ms": 0.13962499999999994
+ }
+]

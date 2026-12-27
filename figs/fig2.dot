@@ -1,0 +1,12 @@
+digraph G { rankdir=LR; nodesep=0.3; ranksep=0.45; bgcolor=white;
+node [shape=plain, fontname="Liberation Serif", fontsize=10];
+edge [fontname="Liberation Serif", fontsize=9, arrowhead=none, color="#404040"];
+S [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3"><tr><td bgcolor="#2F5597"><font color="white"><b>students</b></font></td></tr><tr><td align="left"><u>student_id</u><br align="left"/>name<br align="left"/>email<br align="left"/>programme<br align="left"/></td></tr></table>>];
+C [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3"><tr><td bgcolor="#2F5597"><font color="white"><b>courses</b></font></td></tr><tr><td align="left"><u>course_id</u><br align="left"/>title<br align="left"/>credits (1–4)<br align="left"/></td></tr></table>>];
+E [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3"><tr><td bgcolor="#2F5597"><font color="white"><b>enrolments</b></font></td></tr><tr><td align="left"><u>enrolment_id</u><br align="left"/>student_id (ref)<br align="left"/>course_id (ref)<br align="left"/>semester<br align="left"/>enrolment_date<br align="left"/>status<br align="left"/></td></tr></table>>];
+A [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3"><tr><td bgcolor="#2F5597"><font color="white"><b>audit_events</b></font></td></tr><tr><td align="left"><u>audit_id</u><br align="left"/>enrolment_id (ref, unique)<br align="left"/>action = CREATE<br align="left"/>event_time<br align="left"/></td></tr></table>>];
+S -> E [taillabel="1", headlabel="*"];
+C -> E [taillabel="1", headlabel="*"];
+E -> A [taillabel="1", headlabel="0..1"];
+{rank=same; S; C}
+}
