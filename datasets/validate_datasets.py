@@ -1,5 +1,5 @@
 """
-Validate generated SEG2102 dataset profiles.
+Validate generated dataset profiles.
 
 Checks: manifest checksums, row counts, CSV/JSONL equivalence, unique IDs, parent
 references, allowed values, identifier formats, the compound key
