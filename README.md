@@ -1,7 +1,7 @@
 # Evaluating Data Integrity, Access Control, and Performance in MongoDB and PostgreSQL for University Enrolment
 
 SEG2102 Database Management Systems, final assessment (Sunway University).
-Implementation, datasets, raw results and analysis scripts for the report in `report/SEG2102_Final_Report.pdf`.
+Implementation, datasets, raw results and analysis scripts for the report in `report/TanXinYing_23030265_FinalReport.docx`.
 
 The same university enrolment database is built four times and compared:
 
@@ -11,6 +11,19 @@ The same university enrolment database is built four times and compared:
 | M1 | MongoDB 8.0 | + `$jsonSchema` validators, unique indexes, transactional reference check, atomic audit write |
 | M2 | MongoDB 8.0 | + restricted `enrolment_report` view and a reporter role that can read only the view |
 | P1 | PostgreSQL 16 | Primary/foreign keys, CHECK, UNIQUE, owner-rights view, SELECT granted on the view only |
+
+## Jupyter notebooks
+
+The `notebooks/` folder runs the implementation and reproduces the results step by step. Open it with `jupyter notebook` (or VS Code) from the repository folder, with Docker Desktop running for notebooks 01–03.
+
+| Notebook | What it runs | Report | Time |
+|---|---|---|---|
+| [`00_results_tables_and_figures.ipynb`](notebooks/00_results_tables_and_figures.ipynb) | Rebuilds every result table and figure from the saved raw logs and checks they are identical to the tables used in the report (no database needed) | Tables IX–XV, Figs. 7–12 | ~1 min |
+| [`01_setup_and_E4_enforcement.ipynb`](notebooks/01_setup_and_E4_enforcement.ipynb) | Starts the databases, checks the connection, builds M0/M1/M2/P1 and runs the 36 E4 test cases | Table X | ~5 min |
+| [`02_base_paper_TLC.ipynb`](notebooks/02_base_paper_TLC.ipynb) | Re-runs the base paper's three TLA+ model checks with TLC | Table IX | ~6 min |
+| [`03_benchmark_demo.ipynb`](notebooks/03_benchmark_demo.ipynb) | Live W1–W5 benchmark on all four configurations, shown next to the report's E1 results | Table XI, Fig. 7 | ~5 min |
+
+The notebooks are saved with their outputs. The full-length experiments (E1–E7, 5 repetitions each) take several hours and are run with `run_experiments.sh` (see *Reproduce*).
 
 ## Experiments
 
